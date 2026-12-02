@@ -59,10 +59,6 @@ npm run build:release
 
 开发构建生成 `Ink To Card Test.mnaddon`。正式构建拒绝 `0.0.0` 和覆盖同名安装包。定位与手写媒体能力见 [卡片焦点与手写 API 核对](docs/focus-and-handwriting-api.md)。修改笔迹功能后，仍需在 MarginNote 真机验证。
 
-## 💬 说明与反馈
-
-使用反馈可发到 [MarginNote 中文社区帖子](https://bbs.marginnote.com.cn/t/topic/68658/)。
-
 ## 🙏 致谢
 
 - [mn-docs](https://mn-docs.museday.top)——社区维护的 MarginNote 插件 API 文档。

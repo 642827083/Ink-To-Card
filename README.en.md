@@ -59,10 +59,6 @@ npm run build:release
 
 The development build creates `Ink To Card Test.mnaddon`. A release build rejects version `0.0.0` and stops if the installer already exists. See the [focus and handwriting API notes](docs/focus-and-handwriting-api.md) for host capabilities. Handwriting changes still require verification in MarginNote on a device.
 
-## 💬 Help and feedback
-
-Share feedback in the [MarginNote Chinese community thread](https://bbs.marginnote.com.cn/t/topic/68658/).
-
 ## 🙏 Acknowledgments
 
 - [mn-docs](https://mn-docs.museday.top), the community-maintained MarginNote extension API documentation.
